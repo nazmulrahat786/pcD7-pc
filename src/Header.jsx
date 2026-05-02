@@ -7,14 +7,14 @@ const Header = () => {
             <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
                 
                 {/* Logo */}
-                <h1 className="text-xl font-bold">MyApp</h1>
+                <NavLink to="/" className="text-xl font-bold">MyApp</NavLink>
 
                 {/* Navigation */}
                 <nav className="space-x-6">
                     <NavLink to="/" className="hover:text-gray-300">Home</NavLink>
                     <NavLink to="/users" className="hover:text-gray-300">Users</NavLink>
                     <NavLink to="/about" className="hover:text-gray-300">About</NavLink>
-                    <NavLink to="/profile" className="hover:text-gray-300">Profile</NavLink>
+                  
                 </nav>
 
             </div>
