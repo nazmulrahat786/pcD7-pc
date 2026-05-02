@@ -16,15 +16,7 @@ const Footer = () => {
                     All rights reserved
                 </p>
 
-                {/* Right (optional style accent) */}
-                <div className="flex gap-3 text-xs">
-                    <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 transition">
-                        React
-                    </span>
-                    <span className="px-3 py-1 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 transition">
-                        Tailwind
-                    </span>
-                </div>
+           
 
             </div>
 
